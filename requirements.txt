@@ -1,0 +1,9 @@
+# Core configuration
+python-dotenv>=1.0.0
+
+# Online Mode (Google Gemini Credibility Investigator)
+google-genai>=1.0.0
+
+# Offline Mode (Local RoBERTa Fake-News Classifier)
+torch>=2.1.0
+transformers>=4.40.0
