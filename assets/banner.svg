@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="The Detective: Fake-News and Credibility Investigator">
+  <defs>
+    <linearGradient id="noirBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111013"/>
+      <stop offset="55%" stop-color="#1c1922"/>
+      <stop offset="100%" stop-color="#282018"/>
+    </linearGradient>
+    <radialGradient id="lampGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e9a825" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#b57c14" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#111013" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="240" rx="18" fill="url(#noirBg)"/>
+  <circle cx="165" cy="118" r="105" fill="url(#lampGlow)"/>
+  <!-- Magnifying Glass Emblem -->
+  <circle cx="152" cy="108" r="46" fill="#18161d" stroke="#e9a825" stroke-width="6"/>
+  <circle cx="152" cy="108" r="34" fill="none" stroke="#f4d06f" stroke-width="2" opacity="0.5"/>
+  <line x1="186" y1="142" x2="222" y2="178" stroke="#e9a825" stroke-width="11" stroke-linecap="round"/>
+  <!-- Stylized Headline Lines Inside Lens -->
+  <line x1="130" y1="98" x2="174" y2="98" stroke="#f4efe6" stroke-width="4" stroke-linecap="round"/>
+  <line x1="130" y1="110" x2="168" y2="110" stroke="#a89f94" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="130" y1="122" x2="158" y2="122" stroke="#2a9d8f" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Title & Tagline -->
+  <text x="295" y="102" font-family="Segoe UI, Georgia, serif" font-size="52" font-weight="800" fill="#f4efe6" letter-spacing="3">THE DETECTIVE</text>
+  <text x="297" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600" fill="#e9a825">Noir Fake-News &amp; Credibility Investigator</text>
+  <text x="297" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-style="italic" fill="#b4aa9e">“Every headline leaves fingerprints. Inspect the clues — Online &amp; Offline.”</text>
+</svg>
